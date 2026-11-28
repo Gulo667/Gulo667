@@ -10,7 +10,7 @@
 
 <div align="center">
  
- 🔭 I🔭 I've been working in **Software Test Engineering** for nearly **4 years**, growing from a **Middle Software Test Engineer** into broader **test automation** responsibilities.
+ 🔭 I🔭 I've been working in **Software Test Engineering** for **over 4 years**, growing from a **Middle Software Test Engineer** into broader test automation responsibilities.
 
 💻 My experience includes **Python**, **UiPath**, **test automation**, **test execution**, **debugging**, **test case reviews**, and **quality assurance**. I enjoy finding ways to make testing more efficient, reliable, and maintainable.
 
