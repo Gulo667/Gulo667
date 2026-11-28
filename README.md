@@ -4,17 +4,19 @@
     <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Guliko+Abramishvili!;" />
 </h1>
 
-<h3 align="center">An IT "nerd" with software test engineering experience from Georgia (COUNTRY, NOT THE STATE), currently living in Italy </h3>
+<h3 align="center">"I'm just a girl" with software test engineering experience from Georgia (COUNTRY, NOT THE STATE), currently living in Italy </h3>
 
 <br/>
 
 <div align="center">
  
- 🔭 I’ve been a **Middle Software Test engineer** with nearly 4 years of experience on the field
- 
- 🌱 I’m currently learning **Data Science with Python**, and diving deep into software and Test Engineering - exploring **Pytest** and **Django framework** capabilities
+ 🔭 I🔭 I've been working in **Software Test Engineering** for nearly **4 years**, growing from a **Middle Software Test Engineer** into broader **test automation** responsibilities.
 
-💬 Ask me about **SDET, Python, Django, SQL, Linux services, Italy... or anything [here](https://github.com/Gulo667/Gulo667/issues)**
+💻 My experience includes **Python**, **UiPath**, **test automation**, **test execution**, **debugging**, **test case reviews**, and **quality assurance**. I enjoy finding ways to make testing more efficient, reliable, and maintainable.
+
+🌱 Currently expanding my automation skills with **Playwright** and **Pytest**, while continuing to explore **Python**, **Django**, and **software engineering** practices.
+
+💬 Ask me about **SDET, Uipath, Python, Django, SQL, Linux services, Italy... or anything [here](https://github.com/Gulo667/Gulo667/issues)**
 
 ⚡ Fun fact: **Did you know that the first computer dates back to Adam and Eve? It was an Apple, but with extremely limited memory. 
                 Just one byte. And then everything crashed. 😄🍎**
