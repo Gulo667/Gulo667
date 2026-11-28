@@ -14,9 +14,9 @@
 
 💻 My experience includes **Python**, **UiPath**, **test automation**, **test execution**, **debugging**, **test case reviews**, and **quality assurance**. I enjoy finding ways to make testing more efficient, reliable, and maintainable.
 
-🌱 Currently expanding my automation skills with **Playwright** and **Pytest**, while continuing to explore **Python**, **Django**, and **software engineering** practices.
+🌱 Currently expanding my automation skills with **Playwright** and **Pytest**, while working full-time with **Uipath, RPA and Test automation**, while continuing to explore **Python**, **Django**, and **software engineering** practices.
 
-💬 Ask me about **SDET, Uipath, Python, Django, SQL, Linux services, Italy... or anything [here](https://github.com/Gulo667/Gulo667/issues)**
+💬 Ask me about **SDET, Uipath, Python, Django, SQL, Linux services, currently 20% of Playwright, Italy... or anything [here](https://github.com/Gulo667/Gulo667/issues)**
 
 ⚡ Fun fact: **Did you know that the first computer dates back to Adam and Eve? It was an Apple, but with extremely limited memory. 
                 Just one byte. And then everything crashed. 😄🍎**
