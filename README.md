@@ -39,7 +39,7 @@
 <div align="center">
     <img src="https://skillicons.dev/icons?i=python,django,sql" />
     <br>
-    <img src="https://skillicons.dev/icons?i=bootstrap,vscode,postgresql,github,git,linux,bash,mysql,html,css,javascript,mongodb" /><br>
+    <img src="https://skillicons.dev/icons?i=vscode,postgresql,github,git,linux,bash,mysql,html,css,javascript" /><br>
 </div>
 <br><hr>
 
